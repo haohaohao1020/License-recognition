@@ -202,20 +202,33 @@ class BatchRecognitionWorker(QThread):
                     enhanced = self._preprocessor.enhance_plate(plate_img)
                     rec_result = self._recognizer.recognize(enhanced, det.get("plate_type", "blue_plate"))
 
+                    plate_number = rec_result.get("plate_number", "")
                     confidence = rec_result.get("confidence", 0)
+
+                    if not plate_number:
+                        logger.warning(
+                            "车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: %.2f)",
+                            det.get("confidence", 0)
+                        )
+                        confidence = det.get("confidence", 0.5)
+
                     if confidence > best_conf:
                         best_conf = confidence
                         best_result = {
-                            "plate_number": rec_result.get("plate_number", ""),
+                            "plate_number": plate_number,
                             "confidence": confidence,
                             "plate_type": det.get("plate_type", "unknown"),
                             "plate_type_name": det.get("plate_type_name", "未知类型"),
                             "is_valid": rec_result.get("is_valid", False),
                             "image_path": img_path,
                             "recognized_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+                            "plate_image": cv2.imencode(".png", enhanced)[1].tobytes(),
                         }
 
-                if best_result and best_result["plate_number"]:
+                if best_result is not None:
+                    if not best_result["plate_number"]:
+                        best_result["plate_number"] = f"未识别({os.path.basename(img_path)})"
+                        best_result["is_valid"] = False
                     results.append(best_result)
                     self.single_result.emit(best_result)
 

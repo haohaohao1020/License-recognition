@@ -3,7 +3,7 @@ import os
 from pathlib import Path
 
 
-BASE_DIR = Path(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+BASE_DIR = Path(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 DEFAULT_CONFIG_PATH = BASE_DIR / "config.json"
 
 DEFAULT_CONFIG = {

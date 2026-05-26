@@ -69,9 +69,12 @@ class PlateDetector:
             return []
 
         if self.model is not None:
-            return self._detect_yolo(image)
-        else:
-            return self._detect_traditional(image)
+            detections = self._detect_yolo(image)
+            if detections:
+                return detections
+            logger.info("YOLOv8 未检测到车牌，尝试传统方法...")
+
+        return self._detect_traditional(image)
 
     def _detect_yolo(self, image):
         try:

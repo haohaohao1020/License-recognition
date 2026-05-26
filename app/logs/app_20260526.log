@@ -12018,3 +12018,927 @@
 2026-05-26 20:29:57 [INFO] LicenseRecognition.Database: 数据库连接已关闭
 2026-05-26 20:29:57 [INFO] LicenseRecognition: 程序正常退出
 2026-05-26 20:29:57 [INFO] LicenseRecognition.Database: 数据库连接已关闭
+2026-05-26 20:29:59 [ERROR] LicenseRecognition.Recognizer: PaddleOCR 初始化失败: Unknown argument: show_log
+2026-05-26 20:29:59 [INFO] LicenseRecognition.Database: 数据库连接成功: E:\LLMcode\License recognition\app\data\license_recognition.db
+2026-05-26 20:29:59 [INFO] LicenseRecognition.Database: 数据库表初始化完成
+2026-05-26 20:29:59 [INFO] LicenseRecognition: 主窗口初始化完成
+2026-05-26 20:48:57 [INFO] LicenseRecognition.Detector: YOLOv8 模型加载成功: E:\LLMcode\License recognition\models\license_plate_detector.pt
+2026-05-26 20:48:59 [WARNING] LicenseRecognition.Recognizer: PaddleOCR 标准初始化失败，尝试最小配置: Unknown argument: use_gpu
+2026-05-26 20:48:59 [ERROR] LicenseRecognition.Recognizer: PaddleOCR 最小配置也失败: Unknown argument: use_gpu
+2026-05-26 20:48:59 [INFO] LicenseRecognition.Database: 数据库连接成功: E:\LLMcode\License recognition\data\license_recognition.db
+2026-05-26 20:48:59 [INFO] LicenseRecognition.Database: 数据库表初始化完成
+2026-05-26 20:48:59 [INFO] LicenseRecognition: 主窗口初始化完成
+2026-05-26 20:53:46 [INFO] LicenseRecognition.Detector: YOLOv8 模型加载成功: E:\LLMcode\License recognition\models\license_plate_detector.pt
+2026-05-26 20:53:59 [INFO] LicenseRecognition.Recognizer: PaddleOCR 初始化成功
+2026-05-26 20:53:59 [INFO] LicenseRecognition.Database: 数据库连接成功: E:\LLMcode\License recognition\data\license_recognition.db
+2026-05-26 20:53:59 [INFO] LicenseRecognition.Database: 数据库表初始化完成
+2026-05-26 20:53:59 [INFO] LicenseRecognition: 主窗口初始化完成
+2026-05-26 20:54:08 [INFO] LicenseRecognition.Detector: YOLOv8 模型加载成功: E:\LLMcode\License recognition\models\license_plate_detector.pt
+2026-05-26 20:54:16 [INFO] LicenseRecognition.Recognizer: PaddleOCR 初始化成功
+2026-05-26 20:54:16 [INFO] LicenseRecognition.Database: 数据库连接成功: E:\LLMcode\License recognition\data\license_recognition.db
+2026-05-26 20:54:16 [INFO] LicenseRecognition.Database: 数据库表初始化完成
+2026-05-26 20:54:16 [INFO] LicenseRecognition: 主窗口初始化完成
+2026-05-26 21:03:00 [INFO] LicenseRecognition.Detector: YOLOv8 模型加载成功: E:\LLMcode\License recognition\models\license_plate_detector.pt
+2026-05-26 21:03:08 [INFO] LicenseRecognition.Recognizer: PaddleOCR 初始化成功
+2026-05-26 21:03:08 [INFO] LicenseRecognition.Database: 数据库连接成功: E:\LLMcode\License recognition\data\license_recognition.db
+2026-05-26 21:03:08 [INFO] LicenseRecognition.Database: 数据库表初始化完成
+2026-05-26 21:03:08 [INFO] LicenseRecognition: 主窗口初始化完成
+2026-05-26 21:03:21 [INFO] LicenseRecognition.Database: 数据库连接已关闭
+2026-05-26 21:03:21 [INFO] LicenseRecognition: 程序正常退出
+2026-05-26 21:03:21 [INFO] LicenseRecognition.Database: 数据库连接已关闭
+2026-05-26 21:03:21 [INFO] LicenseRecognition.Database: 数据库连接已关闭
+2026-05-26 21:03:21 [INFO] LicenseRecognition: 程序正常退出
+2026-05-26 21:03:21 [INFO] LicenseRecognition.Database: 数据库连接已关闭
+2026-05-26 21:03:22 [INFO] LicenseRecognition.Database: 数据库连接已关闭
+2026-05-26 21:03:22 [INFO] LicenseRecognition: 程序正常退出
+2026-05-26 21:03:22 [INFO] LicenseRecognition.Database: 数据库连接已关闭
+2026-05-26 21:03:22 [INFO] LicenseRecognition.Database: 数据库连接已关闭
+2026-05-26 21:03:22 [INFO] LicenseRecognition: 程序正常退出
+2026-05-26 21:03:22 [INFO] LicenseRecognition.Database: 数据库连接已关闭
+2026-05-26 21:03:26 [INFO] LicenseRecognition.Detector: YOLOv8 模型加载成功: E:\LLMcode\License recognition\models\license_plate_detector.pt
+2026-05-26 21:03:34 [INFO] LicenseRecognition.Recognizer: PaddleOCR 初始化成功
+2026-05-26 21:03:34 [INFO] LicenseRecognition.Database: 数据库连接成功: E:\LLMcode\License recognition\data\license_recognition.db
+2026-05-26 21:03:34 [INFO] LicenseRecognition.Database: 数据库表初始化完成
+2026-05-26 21:03:34 [INFO] LicenseRecognition: 主窗口初始化完成
+2026-05-26 21:03:41 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:42 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:42 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.90)
+2026-05-26 21:03:42 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 1, 车牌: 未识别(00272389846743295-90_90-371&537_436&575-436&571_371&575_371&538_430&537-0_0_3_25_25_24_29_29-118-7.jpg)
+2026-05-26 21:03:42 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:42 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:42 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.88)
+2026-05-26 21:03:42 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 2, 车牌: 未识别(00709051724137931-87_269-323&560_464&606-464&606_325&606_323&570_457&560-0_0_3_26_29_33_29_29-134-2.jpg)
+2026-05-26 21:03:42 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:43 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:43 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.89)
+2026-05-26 21:03:43 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 3, 车牌: 未识别(00709051724137931-91_269-297&581_438&627-438&627_297&621_298&581_435&585-0_0_3_26_29_33_29_29-101-2.jpg)
+2026-05-26 21:03:43 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:43 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:43 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.88)
+2026-05-26 21:03:43 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 4, 车牌: 未识别(00725933908045977-89_258-304&500_445&547-445&547_311&539_304&504_438&500-0_0_3_31_29_26_29_32-96-2.jpg)
+2026-05-26 21:03:43 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:44 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:44 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.90)
+2026-05-26 21:03:44 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 5, 车牌: 未识别(0078125-88_270-267&518_412&567-412&563_268&567_267&525_409&518-0_0_3_29_25_32_32_32-159-40.jpg)
+2026-05-26 21:03:44 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:44 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:44 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.88)
+2026-05-26 21:03:44 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 6, 车牌: 未识别(0078125-90_264-301&558_446&607-446&607_305&606_301&558_443&558-0_0_5_24_24_31_27_24-142-6.jpg)
+2026-05-26 21:03:44 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:45 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:45 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.89)
+2026-05-26 21:03:45 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 7, 车牌: 未识别(0080830938697318-90_268-300&469_457&516-456&515_300&516_301&469_457&469-0_0_3_24_24_29_25_32-112-63.jpg)
+2026-05-26 21:03:45 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:45 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:45 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.89)
+2026-05-26 21:03:45 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 8, 车牌: 未识别(00875-90_263-221&525_395&571-395&571_226&570_221&525_394&526-0_0_3_24_32_32_25_29-191-64.jpg)
+2026-05-26 21:03:45 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:46 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:46 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:03:46 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 9, 车牌: 未识别(009375-86_267-103&515_248&574-248&562_108&574_103&526_245&515-0_0_3_32_29_30_29_32-102-134.jpg)
+2026-05-26 21:03:46 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:46 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:46 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.91)
+2026-05-26 21:03:46 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 10, 车牌: 未识别(0095102969348659-90_263-294&559_463&610-463&610_294&608_299&559_463&559-0_0_3_25_30_30_27_32-101-40.jpg)
+2026-05-26 21:03:46 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:47 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:47 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.91)
+2026-05-26 21:03:47 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 11, 车牌: 未识别(01-90_265-231&522_405&574-405&571_235&574_231&523_403&522-0_0_3_1_28_29_30_30-134-56.jpg)
+2026-05-26 21:03:47 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:47 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:47 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:03:47 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 12, 车牌: 未识别(0116438802083-102_256-206&478_353&558-352&558_207&519_206&478_353&513-0_0_3_25_32_33_32_33-42-23.jpg)
+2026-05-26 21:03:47 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:48 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:48 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.90)
+2026-05-26 21:03:48 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 13, 车牌: 未识别(011875-90_267-264&550_435&613-435&605_267&613_264&550_430&550-0_0_3_28_30_31_30_32-140-13.jpg)
+2026-05-26 21:03:48 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:49 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:49 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.91)
+2026-05-26 21:03:49 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 14, 车牌: 未识别(01375-90_254-291&542_489&606-489&601_307&606_291&542_481&543-0_0_5_24_24_31_29_26-224-21.jpg)
+2026-05-26 21:03:49 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:49 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:49 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:03:49 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 15, 车牌: 未识别(0157411024306-79_277-464&608_627&705-627&660_467&705_464&643_619&608-0_0_3_24_25_31_32_25-86-51.jpg)
+2026-05-26 21:03:49 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:50 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:50 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.89)
+2026-05-26 21:03:50 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 16, 车牌: 未识别(0163433908045977-91_268-333&494_528&571-526&565_333&571_336&494_528&499-0_0_3_24_31_25_25_25-84-3.jpg)
+2026-05-26 21:03:50 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:50 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:50 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:03:50 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 17, 车牌: 未识别(01755859375-98_253-325&357_511&453-508&453_333&413_325&357_511&388-0_0_3_17_25_25_26_31-143-51.jpg)
+2026-05-26 21:03:50 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:51 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:51 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:03:51 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 18, 车牌: 未识别(0176443142361-84_250-313&479_474&589-462&552_313&589_333&495_474&479-0_0_3_17_24_33_24_30-157-227.jpg)
+2026-05-26 21:03:51 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:51 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:51 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:03:51 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 19, 车牌: 未识别(0176822916667-98_274-235&393_429&485-425&485_235&451_238&393_429&423-0_0_3_24_30_32_24_33-85-71.jpg)
+2026-05-26 21:03:51 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:52 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:52 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:03:52 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 20, 车牌: 未识别(0182649739583-102_106-240&504_421&606-421&606_243&564_240&504_417&535-0_0_3_26_25_24_25_33-95-27.jpg)
+2026-05-26 21:03:52 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:52 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:52 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.91)
+2026-05-26 21:03:52 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 21, 车牌: 未识别(0192816091954023-91_255-277&455_521&527-521&527_291&518_277&455_517&462-0_0_5_25_29_25_26_31-235-21.jpg)
+2026-05-26 21:03:52 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:53 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:53 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:03:53 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 22, 车牌: 未识别(0202039930556-98_250-254&434_450&538-450&538_267&504_254&434_441&465-0_0_3_24_25_27_28_29-113-67.jpg)
+2026-05-26 21:03:53 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:53 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:53 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:03:53 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 23, 车牌: 未识别(0203125-101_90-312&467_492&581-490&581_312&535_312&467_492&508-10_0_3_25_26_25_25_25-67-16.jpg)
+2026-05-26 21:03:53 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:54 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:54 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:03:54 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 24, 车牌: 未识别(0204058908045977-89_261-180&493_427&569-427&564_191&569_180&499_418&493-0_0_3_27_24_27_30_30-130-48.jpg)
+2026-05-26 21:03:54 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:55 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:55 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:03:55 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 25, 车牌: 未识别(0205794270833-97_273-187&486_405&582-399&582_187&547_190&486_405&517-0_0_3_24_25_30_31_31-86-94.jpg)
+2026-05-26 21:03:55 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:55 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:55 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:03:55 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 26, 车牌: 未识别(0206976996528-106_281-226&517_401&636-399&636_226&576_230&517_401&573-0_0_3_24_25_32_31_25-97-77.jpg)
+2026-05-26 21:03:55 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:56 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:56 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:03:56 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 27, 车牌: 未识别(0207204861111-95_254-255&398_472&494-472&494_266&460_255&398_465&421-0_0_3_24_33_27_25_24-152-118.jpg)
+2026-05-26 21:03:56 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:56 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:56 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:03:56 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 28, 车牌: 未识别(020732421875-99_278-217&372_410&480-410&480_217&438_218&372_406&407-0_0_3_24_25_29_33_33-78-26.jpg)
+2026-05-26 21:03:56 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:57 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:57 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:03:57 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 29, 车牌: 未识别(0208344184028-97_253-234&448_445&548-445&548_244&512_234&448_438&479-0_0_3_25_26_27_30_32-113-193.jpg)
+2026-05-26 21:03:57 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:57 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:57 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:03:57 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 30, 车牌: 未识别(0214800347222-101_280-238&430_434&540-432&540_238&495_239&430_434&474-0_0_3_24_30_29_30_29-93-86.jpg)
+2026-05-26 21:03:57 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:58 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:58 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:03:58 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 31, 车牌: 未识别(0216818576389-81_104-179&458_385&564-380&529_182&564_179&482_385&458-0_0_3_24_33_32_30_31-119-5.jpg)
+2026-05-26 21:03:58 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:58 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:58 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.96)
+2026-05-26 21:03:58 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 32, 车牌: 未识别(0217621527778-101_277-310&502_494&621-488&621_310&567_314&502_494&543-0_0_3_24_32_25_32_25-105-24.jpg)
+2026-05-26 21:03:58 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:59 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:59 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.91)
+2026-05-26 21:03:59 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 33, 车牌: 未识别(021875-90_263-188&518_449&595-448&595_194&581_188&518_449&518-0_0_5_24_29_33_33_32-191-12.jpg)
+2026-05-26 21:03:59 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:03:59 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:03:59 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:03:59 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 34, 车牌: 未识别(0220833333333-97_90-279&472_491&577-489&577_279&541_279&472_491&503-0_0_3_24_24_33_28_25-91-61.jpg)
+2026-05-26 21:03:59 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:00 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:00 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:00 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 35, 车牌: 未识别(02212890625-103_107-252&469_450&582-450&582_252&528_258&469_446&511-0_0_3_24_30_30_26_26-98-129.jpg)
+2026-05-26 21:04:00 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:00 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:00 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:00 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 36, 车牌: 未识别(0221419270833-79_272-216&451_395&576-395&524_228&576_216&491_387&451-0_0_3_24_24_25_24_24-106-82.jpg)
+2026-05-26 21:04:01 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:01 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:01 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:01 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 37, 车牌: 未识别(022236328125-82_273-254&395_461&503-461&462_259&503_254&428_454&395-0_0_3_26_32_32_32_31-139-35.jpg)
+2026-05-26 21:04:01 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:02 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:02 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:02 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 38, 车牌: 未识别(0223958333333-99_258-237&380_452&485-450&485_240&445_237&380_452&420-0_0_5_24_30_31_32_33-144-171.jpg)
+2026-05-26 21:04:02 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:02 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:02 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:02 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 39, 车牌: 未识别(0224186197917-96_254-165&445_378&551-378&551_175&509_165&445_376&472-0_0_3_24_32_33_26_33-147-33.jpg)
+2026-05-26 21:04:02 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:03 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:03 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:03 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 40, 车牌: 未识别(0227083333333-97_251-273&361_491&466-491&466_285&426_273&361_482&390-0_0_3_24_32_27_24_31-145-28.jpg)
+2026-05-26 21:04:03 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:03 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:03 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:03 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 41, 车牌: 未识别(0227864583333-81_272-245&434_455&543-455&502_253&543_245&470_451&434-0_0_3_24_26_29_24_30-123-85.jpg)
+2026-05-26 21:04:03 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:04 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:04 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:04 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 42, 车牌: 未识别(0227994791667-98_251-294&492_500&604-500&604_306&561_294&492_485&522-0_0_3_24_25_30_26_25-108-131.jpg)
+2026-05-26 21:04:04 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:04 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:04 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:04 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 43, 车牌: 未识别(02296875-88_260-248&480_500&572-494&553_248&572_258&490_500&480-0_0_3_25_30_30_32_32-121-234.jpg)
+2026-05-26 21:04:04 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:05 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:05 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:05 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 44, 车牌: 未识别(0230143229167-83_272-213&407_423&517-423&480_219&517_213&435_422&407-0_0_3_24_27_33_25_25-79-29.jpg)
+2026-05-26 21:04:05 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:05 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:05 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:05 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 45, 车牌: 未识别(0232606336806-82_255-294&427_515&534-511&503_294&534_302&461_515&427-0_0_3_24_24_25_26_25-115-103.jpg)
+2026-05-26 21:04:05 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:06 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:06 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:06 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 46, 车牌: 未识别(0234548611111-80_258-219&454_412&576-410&524_219&576_221&494_412&454-0_0_3_24_26_28_24_32-127-44.jpg)
+2026-05-26 21:04:06 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:07 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:07 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:07 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 47, 车牌: 未识别(0234700520833-100_258-34&485_240&600-239&600_36&550_34&485_240&528-0_0_3_26_26_30_33_27-159-241.jpg)
+2026-05-26 21:04:07 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:07 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:07 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:07 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 48, 车牌: 未识别(0237131076389-99_90-216&403_439&511-434&511_216&470_216&403_439&445-0_0_3_17_25_24_25_25-108-23.jpg)
+2026-05-26 21:04:07 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:08 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:08 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.96)
+2026-05-26 21:04:08 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 49, 车牌: 未识别(0237727864583-101_90-231&419_432&538-430&538_231&482_231&419_432&464-0_0_3_24_30_25_29_25-142-33.jpg)
+2026-05-26 21:04:08 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:08 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:08 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:08 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 50, 车牌: 未识别(0238541666667-95_261-165&380_394&485-394&485_169&446_165&380_392&406-0_0_3_24_31_27_30_33-109-142.jpg)
+2026-05-26 21:04:08 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:09 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:09 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:09 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 51, 车牌: 未识别(0240288628472-101_253-217&397_432&509-432&509_223&461_217&397_430&445-0_0_3_17_25_24_25_25-134-92.jpg)
+2026-05-26 21:04:09 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:09 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:09 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:09 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 52, 车牌: 未识别(0241102430556-82_277-275&414_495&525-492&485_276&525_275&451_495&414-0_0_3_24_31_24_30_32-103-60.jpg)
+2026-05-26 21:04:09 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:10 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:10 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:10 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 53, 车牌: 未识别(0241276041667-100_256-258&418_462&537-462&537_262&483_258&418_457&459-1_0_5_26_27_24_26_26-111-62.jpg)
+2026-05-26 21:04:10 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:10 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:10 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:10 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 54, 车牌: 未识别(024169921875-94_257-265&420_490&528-490&528_274&490_265&420_475&439-0_0_3_24_24_25_30_30-113-39.jpg)
+2026-05-26 21:04:10 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:11 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:11 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:11 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 55, 车牌: 未识别(0242078993056-97_256-173&459_403&565-403&565_180&530_173&459_403&492-0_0_3_25_30_30_32_32-96-82.jpg)
+2026-05-26 21:04:11 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:12 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:12 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:12 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 56, 车牌: 未识别(0243294270833-99_251-184&471_386&593-386&593_195&543_184&471_377&507-0_0_3_25_25_25_31_26-91-50.jpg)
+2026-05-26 21:04:12 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:12 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:12 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:12 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 57, 车牌: 未识别(0244596354167-81_258-249&416_470&528-466&481_249&528_252&458_470&416-0_0_3_25_26_30_32_32-133-329.jpg)
+2026-05-26 21:04:12 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:13 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:13 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:13 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 58, 车牌: 未识别(0244791666667-96_244-207&402_447&505-447&505_228&467_207&402_426&431-0_0_3_24_29_25_32_24-67-23.jpg)
+2026-05-26 21:04:13 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:13 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:13 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:13 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 59, 车牌: 未识别(0246137152778-102_108-288&455_502&571-502&571_291&520_288&455_496&502-0_0_3_24_31_24_30_32-129-20.jpg)
+2026-05-26 21:04:13 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:14 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:14 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:14 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 60, 车牌: 未识别(02484375-101_246-262&455_478&571-478&571_275&519_262&455_472&500-0_0_3_24_28_29_25_32-133-26.jpg)
+2026-05-26 21:04:14 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:14 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:14 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.96)
+2026-05-26 21:04:14 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 61, 车牌: 未识别(0249565972222-109_245-317&457_501&594-501&594_322&519_317&457_499&526-0_0_5_25_24_24_24_25-107-26.jpg)
+2026-05-26 21:04:14 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:15 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:15 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:04:15 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 62, 车牌: 未识别(025-90_267-216&444_477&531-472&526_216&531_220&446_477&444-0_0_3_26_24_24_32_32-128-98.jpg)
+2026-05-26 21:04:15 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:16 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:16 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.87)
+2026-05-26 21:04:16 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 63, 车牌: 未识别(0252705938697318-90_256-159&501_505&567-503&563_174&567_159&501_505&501-0_0_3_24_30_30_33_25-84-182.jpg)
+2026-05-26 21:04:16 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:16 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:16 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:16 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 64, 车牌: 未识别(0253515625-104_251-212&419_410&548-410&548_217&488_212&419_408&473-0_0_3_24_32_25_30_30-113-60.jpg)
+2026-05-26 21:04:16 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:17 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:17 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:17 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 65, 车牌: 未识别(0254253472222-84_262-228&458_460&569-458&530_228&569_230&489_460&458-0_0_3_24_30_33_29_29-190-311.jpg)
+2026-05-26 21:04:17 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:17 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:17 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:17 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 66, 车牌: 未识别(0254991319444-98_253-215&442_450&551-450&551_225&514_215&442_444&479-0_0_3_25_33_25_33_33-118-73.jpg)
+2026-05-26 21:04:17 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:18 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:18 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:18 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 67, 车牌: 未识别(02556640625-96_261-293&493_524&605-522&605_296&564_293&493_524&524-0_0_3_25_25_33_25_25-151-271.jpg)
+2026-05-26 21:04:18 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:19 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:19 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:19 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 68, 车牌: 未识别(025634765625-84_261-256&410_481&525-479&483_256&525_259&436_481&410-0_0_3_24_30_32_29_26-105-22.jpg)
+2026-05-26 21:04:19 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:19 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:19 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:19 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 69, 车牌: 未识别(0257335069444-97_84-229&502_471&609-470&609_233&574_229&502_471&532-0_0_3_26_33_25_26_27-95-99.jpg)
+2026-05-26 21:04:19 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:20 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:20 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:20 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:20 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:20 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:20 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 70, 车牌: 未识别(0261089409722-99_258-218&379_445&495-445&495_221&446_218&379_444&422-0_0_5_24_30_31_32_33-140-50.jpg)
+2026-05-26 21:04:20 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:21 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:21 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:21 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 71, 车牌: 未识别(0261924913194-98_258-215&418_454&528-454&528_219&485_215&418_452&457-0_0_3_24_29_29_32_30-130-102.jpg)
+2026-05-26 21:04:21 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:21 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:21 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:21 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 72, 车牌: 未识别(02625-80_257-201&438_417&561-413&511_201&561_204&480_417&438-1_0_3_24_31_26_26_29-89-82.jpg)
+2026-05-26 21:04:22 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:22 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:22 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:22 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 73, 车牌: 未识别(02625-94_253-242&460_494&565-494&565_256&530_242&460_485&480-0_0_3_24_24_29_25_32-76-47.jpg)
+2026-05-26 21:04:22 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:23 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:23 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:23 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 74, 车牌: 未识别(026318359375-83_269-226&476_471&584-471&546_235&584_226&512_464&476-0_0_3_24_33_29_29_24-141-173.jpg)
+2026-05-26 21:04:23 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:23 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:23 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:23 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 75, 车牌: 未识别(026318359375-96_253-216&398_461&506-461&506_228&470_216&398_453&430-0_0_5_24_31_24_24_24-91-89.jpg)
+2026-05-26 21:04:23 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:24 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:24 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:24 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 76, 车牌: 未识别(026318359375-96_255-244&411_489&519-489&519_253&479_244&411_484&439-0_0_3_24_32_32_24_33-102-54.jpg)
+2026-05-26 21:04:24 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:24 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:24 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:24 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 77, 车牌: 未识别(0265625-92_262-199&393_487&486-487&486_205&467_199&393_486&406-0_0_3_24_29_29_30_30-92-122.jpg)
+2026-05-26 21:04:24 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:25 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:25 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:25 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 78, 车牌: 未识别(0266525607639-77_90-267&400_470&532-470&470_267&532_267&454_469&400-0_0_3_24_32_31_30_24-130-34.jpg)
+2026-05-26 21:04:25 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:26 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:26 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:26 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 79, 车牌: 未识别(02671875-97_261-254&467_482&585-478&585_256&542_254&467_482&501-0_0_3_25_32_30_32_30-58-60.jpg)
+2026-05-26 21:04:26 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:26 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:26 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:26 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 80, 车牌: 未识别(0267339409722-95_256-220&423_474&529-474&529_230&494_220&423_467&449-0_0_3_25_25_24_24_24-115-61.jpg)
+2026-05-26 21:04:26 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:27 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:27 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:27 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 81, 车牌: 未识别(0268500434028-86_258-212&450_457&561-441&523_212&561_223&471_457&450-0_0_3_25_25_32_25_29-105-119.jpg)
+2026-05-26 21:04:27 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:27 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:27 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:27 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 82, 车牌: 未识别(0269097222222-84_250-201&446_449&555-428&516_201&555_219&473_449&446-0_0_3_25_26_32_32_32-121-223.jpg)
+2026-05-26 21:04:27 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:28 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:28 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.96)
+2026-05-26 21:04:28 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 83, 车牌: 未识别(0269270833333-107_90-288&454_476&598-476&598_288&519_288&454_473&518-0_0_3_26_25_31_33_32-112-131.jpg)
+2026-05-26 21:04:28 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:28 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:28 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:28 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 84, 车牌: 未识别(0270518663194-98_274-308&420_541&537-532&537_308&493_312&420_541&457-0_0_3_25_24_24_24_32-91-73.jpg)
+2026-05-26 21:04:28 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:29 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:29 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:29 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 85, 车牌: 未识别(0270844184028-99_246-193&443_422&562-422&562_209&513_193&443_404&482-0_0_3_26_24_32_25_25-88-129.jpg)
+2026-05-26 21:04:29 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:30 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:30 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:30 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 86, 车牌: 未识别(0270844184028-99_277-204&473_433&593-428&593_204&540_206&473_433&515-0_0_5_25_32_30_32_30-134-70.jpg)
+2026-05-26 21:04:30 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:30 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:30 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:30 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 87, 车牌: 未识别(0271440972222-97_255-256&478_492&594-492&594_265&550_256&478_485&511-0_0_3_24_28_33_29_32-122-87.jpg)
+2026-05-26 21:04:30 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:31 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:31 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:04:31 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 88, 车牌: 未识别(0273227969348659-90_247-179&567_505&644-505&644_208&643_179&567_495&567-0_0_5_24_24_31_24_32-71-167.jpg)
+2026-05-26 21:04:31 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:31 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:31 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:31 [INFO] LicenseRecognition.Database: 记录插入成功, ID: 89, 车牌: 未识别(027392578125-96_258-228&432_483&540-483&540_234&501_228&432_476&461-0_0_3_24_24_24_24_24-81-80.jpg)
+2026-05-26 21:04:31 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:32 [INFO] LicenseRecognition.Database: 数据库连接已关闭
+2026-05-26 21:04:32 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:32 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:32 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:33 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:33 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:33 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:33 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:33 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:33 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:34 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:34 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:34 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:34 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:34 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:34 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:35 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:35 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:35 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:35 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:35 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:35 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:36 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:36 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:36 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:36 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:36 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.96)
+2026-05-26 21:04:36 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:37 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:37 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:37 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:37 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:37 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:37 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:38 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:38 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:38 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:39 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:39 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:39 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:39 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:39 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:39 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:40 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:40 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:40 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:40 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:40 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:40 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:41 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:41 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:41 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:41 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:41 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:41 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:42 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:42 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:42 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:42 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:42 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:42 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:43 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:43 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:43 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:44 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:44 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:44 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:44 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:44 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:44 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:45 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:45 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.91)
+2026-05-26 21:04:45 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:45 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:45 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:04:45 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:46 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:46 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:04:46 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:46 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:46 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:46 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:47 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:47 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:47 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:47 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:47 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:47 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:48 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:48 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:48 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:49 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:49 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:49 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:49 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:49 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:49 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:50 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:50 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:50 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:50 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:50 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:50 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:51 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:51 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:51 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:51 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:51 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:51 [INFO] LicenseRecognition.Detector: YOLO检测到 2 个车牌
+2026-05-26 21:04:52 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:52 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:52 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:52 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.51)
+2026-05-26 21:04:52 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:53 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:53 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:53 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:53 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:53 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:53 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:54 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:54 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:54 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:55 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:55 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:55 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:55 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:55 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:55 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:56 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:56 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:56 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:56 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:56 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:04:56 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:57 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:57 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:57 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:57 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:57 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:57 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:58 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:58 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:58 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:58 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:58 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:04:58 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:59 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:59 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:59 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:04:59 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:04:59 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:04:59 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:00 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:00 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:00 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:00 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:00 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:00 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:01 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:01 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:01 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:01 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:01 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:02 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:02 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:02 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:02 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:03 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:03 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:03 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:03 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:03 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:03 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:04 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:04 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:04 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:04 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:04 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.91)
+2026-05-26 21:05:04 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:05 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:05 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:05 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:05 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:05 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:05 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:06 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:06 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:06 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:06 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:06 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:06 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:07 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:07 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:05:07 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:08 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:08 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:08 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:08 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:08 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:08 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:09 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:09 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:09 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:09 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:09 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:09 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:10 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:10 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:05:10 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:10 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:10 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:05:10 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:11 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:11 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:11 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:11 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:11 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:11 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:12 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:12 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:05:12 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:12 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:12 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:05:12 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:13 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:13 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:13 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:13 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:13 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:13 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:14 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:14 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:14 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:15 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:15 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:15 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:15 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:15 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:05:15 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:16 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:16 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:16 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:16 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:16 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:16 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:17 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:17 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:17 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:17 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:17 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:17 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:18 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:18 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:18 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:18 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:18 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:18 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:19 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:19 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:19 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:19 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:19 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:05:19 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:20 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:20 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:20 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:21 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:21 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:21 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:21 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:21 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:05:21 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:22 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:22 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:22 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:22 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:22 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:05:22 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:23 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:23 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:23 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:23 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:23 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:23 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:24 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:24 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:24 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:24 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:24 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:24 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:25 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:25 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:25 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:25 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:25 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:25 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:26 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:26 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.91)
+2026-05-26 21:05:26 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:26 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:26 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:05:27 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:27 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:27 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:05:27 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:28 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:28 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:28 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:28 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:28 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:28 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:29 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:29 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.94)
+2026-05-26 21:05:29 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:29 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:29 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.95)
+2026-05-26 21:05:29 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:30 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:30 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.93)
+2026-05-26 21:05:30 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌
+2026-05-26 21:05:30 [WARNING] LicenseRecognition.Recognizer: PaddleOCR predict 方法失败: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-05-26 21:05:30 [WARNING] LicenseRecognition.MainWindow: 车牌检测成功但OCR识别失败，使用检测置信度作为参考 (检测置信度: 0.92)
+2026-05-26 21:05:30 [INFO] LicenseRecognition.Detector: YOLO检测到 1 个车牌

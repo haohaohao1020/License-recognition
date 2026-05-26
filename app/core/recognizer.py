@@ -1,6 +1,7 @@
 import os
 import cv2
 import numpy as np
+import traceback
 from app.utils.logger import get_logger
 
 logger = get_logger("Recognizer")
@@ -34,21 +35,23 @@ class PlateRecognizer:
         try:
             from paddleocr import PaddleOCR
             lang = self.config.get("ocr_language", "ch")
-            use_angle = self.config.get("ocr_use_angle_cls", True)
-            self.ocr = PaddleOCR(
-                use_angle_cls=use_angle,
-                lang=lang,
-                show_log=False,
-            )
-            logger.info("PaddleOCR 初始化成功")
-        except ImportError:
+            try:
+                self.ocr = PaddleOCR(
+                    use_angle_cls=True,
+                    lang=lang,
+                )
+                logger.info("PaddleOCR 初始化成功")
+            except Exception as init_error:
+                logger.warning("PaddleOCR 初始化失败: %s", str(init_error))
+                self.ocr = None
+        except ImportError as e:
             logger.warning(
                 "PaddleOCR 未安装，字符识别功能不可用。"
-                "请安装: pip install paddleocr paddlepaddle"
+                "请安装: pip install paddleocr paddlepaddle (错误: %s)", str(e)
             )
             self.ocr = None
         except Exception as e:
-            logger.error("PaddleOCR 初始化失败: %s", str(e))
+            logger.error("PaddleOCR 初始化异常: %s", str(e))
             self.ocr = None
 
     def recognize(self, plate_img, plate_type="blue_plate"):
@@ -84,19 +87,47 @@ class PlateRecognizer:
             return result
 
         try:
-            ocr_result = self.ocr.ocr(plate_img, cls=True)
-            if not ocr_result or not ocr_result[0]:
+            try:
+                ocr_result = self.ocr.ocr(plate_img, cls=True)
+            except TypeError:
+                try:
+                    ocr_result = self.ocr.predict(plate_img)
+                except Exception as e:
+                    logger.warning("PaddleOCR predict 方法失败: %s", str(e))
+                    return result
+
+            if not ocr_result:
                 return result
+
+            if isinstance(ocr_result, list) and len(ocr_result) > 0:
+                if isinstance(ocr_result[0], list) and len(ocr_result[0]) > 0:
+                    ocr_result = ocr_result[0]
+                elif ocr_result[0] is None:
+                    return result
 
             texts = []
             confidences = []
-            for line in ocr_result[0]:
-                text = line[1][0]
-                conf = line[1][1]
+            for line in ocr_result:
+                if line is None:
+                    continue
+                if isinstance(line, (list, tuple)) and len(line) >= 2:
+                    if isinstance(line[1], (list, tuple)) and len(line[1]) >= 2:
+                        text = line[1][0]
+                        conf = line[1][1]
+                    else:
+                        text = line[0] if len(line) > 0 else ""
+                        conf = line[1] if len(line) > 1 else 0.0
+                elif hasattr(line, 'text'):
+                    text = line.text
+                    conf = line.confidence if hasattr(line, 'confidence') else 0.0
+                else:
+                    text = str(line)
+                    conf = 0.5
+
                 cleaned = self._clean_text(text)
                 if cleaned:
                     texts.append(cleaned)
-                    confidences.append(conf)
+                    confidences.append(float(conf))
 
             if not texts:
                 return result
@@ -114,11 +145,11 @@ class PlateRecognizer:
 
             result["is_valid"] = self.validate_plate_format(full_text, plate_type)
 
-            logger.info("识别结果: %s (置信度: %.2f, 合法: %s", full_text, avg_conf, result["is_valid"])
+            logger.info("识别结果: %s (置信度: %.2f, 合法: %s)", full_text, avg_conf, result["is_valid"])
             return result
 
         except Exception as e:
-            logger.error("OCR 识别失败: %s", str(e))
+            logger.error("OCR 识别失败: %s\n%s", str(e), traceback.format_exc())
             return result
 
     def _clean_text(self, text):

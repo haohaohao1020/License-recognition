@@ -1,0 +1,29 @@
+{
+    "log_level": "INFO",
+    "theme": "dark",
+    "database_path": "E:\\LLMcode\\License recognition\\data\\license_recognition.db",
+    "models": {
+        "yolo_model_path": "E:\\LLMcode\\License recognition\\models\\license_plate_detector.pt",
+        "ocr_language": "ch",
+        "ocr_use_angle_cls": true
+    },
+    "detection": {
+        "conf_threshold": 0.5,
+        "iou_threshold": 0.45,
+        "max_detected_plates": 10
+    },
+    "preprocessing": {
+        "gaussian_kernel": 5,
+        "edge_low_threshold": 50,
+        "edge_high_threshold": 150,
+        "morph_kernel_size": 3
+    },
+    "recognition": {
+        "min_confidence": 0.6,
+        "save_cropped_plates": true,
+        "cropped_plates_dir": "E:\\LLMcode\\License recognition\\data\\cropped_plates"
+    },
+    "export": {
+        "default_export_dir": "E:\\LLMcode\\License recognition\\exports"
+    }
+}
