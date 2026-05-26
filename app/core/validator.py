@@ -16,9 +16,9 @@ class PlateValidator:
         "陕", "甘", "青", "宁", "新", "蒙", "晋", "吉", "闽",
     }
 
-    LETTERS = set("ABCDEFGHJKLMNPQRSTUVWXYZ")
-    LETTERS.remove("I")
-    LETTERS.remove("O")
+    LETTERS = set("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
+    LETTERS.discard("I")
+    LETTERS.discard("O")
     DIGITS = set("0123456789")
     ALL_CHARS = LETTERS | DIGITS
 
@@ -69,7 +69,7 @@ class PlateValidator:
             result["errors"].append("车牌号码为空")
             return result
 
-        if not isinstance(plate_text):
+        if not isinstance(plate_text, str):
             result["errors"].append("车牌号码格式不正确")
             return result
 

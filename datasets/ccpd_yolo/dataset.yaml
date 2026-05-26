@@ -1,0 +1,13 @@
+# CCPD2020 车牌检测数据集
+# 生成时间: 自动生成
+
+path: e:\LLMcode\License recognition\datasets\ccpd_yolo
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: blue_plate
+  1: green_plate
+  2: yellow_plate
+  3: new_energy
